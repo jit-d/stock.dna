@@ -1,22 +1,14 @@
 {
   "symbol": "AFCONS",
-  "updated_at": "2026-11-27T19:40:47.839785",
-  "latest_price": 220.83,
-  "final_signal": "NEUTRAL",
+  "updated_at": "2026-11-28T18:31:10.454233",
+  "latest_price": 218.56,
+  "final_signal": "SELL",
   "signal_summary": {
-    "buy_signals": 3,
+    "buy_signals": 2,
     "sell_signals": 3,
     "total_indicators": 10
   },
   "candles": [
-    {
-      "time": "2025-11-27",
-      "open": 408.5,
-      "high": 412.8500061035156,
-      "low": 405.0,
-      "close": 411.1000061035156,
-      "volume": 471572
-    },
     {
       "time": "2025-11-28",
       "open": 411.45001220703125,
@@ -1968,48 +1960,64 @@
       "low": 218.4600067138672,
       "close": 220.8300018310547,
       "volume": 441016
+    },
+    {
+      "time": "2026-11-26",
+      "open": 220.00999450683594,
+      "high": 224.9499969482422,
+      "low": 219.00999450683594,
+      "close": 223.22000122070312,
+      "volume": 333458
+    },
+    {
+      "time": "2026-11-27",
+      "open": 223.0,
+      "high": 224.3000030517578,
+      "low": 218.0,
+      "close": 218.55999755859375,
+      "volume": 417236
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 60.47,
+      "value": 48.99,
       "signal": "NEUTRAL"
     },
     "StochasticRSI": {
-      "value": 94.95,
-      "signal": "SELL"
+      "value": 61.46,
+      "signal": "NEUTRAL"
     },
     "MACD": {
-      "value": -4.13,
+      "value": -3.32,
       "signal": "BUY"
     },
-    "MACD_Histogram": 1.97,
+    "MACD_Histogram": 1.8,
     "CCI": {
-      "value": 86.76,
+      "value": 53.78,
       "signal": "NEUTRAL"
     },
     "Williams_R": {
-      "value": -48.02,
+      "value": -69.92,
       "signal": "NEUTRAL"
     },
     "ROC": {
-      "value": 0.63,
+      "value": 2.08,
       "signal": "BUY"
     },
     "Momentum": {
-      "value": 6.73,
-      "signal": "BUY"
+      "value": -2.77,
+      "signal": "SELL"
     },
     "MFI": {
-      "value": 82.15,
+      "value": 82.03,
       "signal": "SELL"
     },
     "Ultimate_Oscillator": {
-      "value": 38.44,
+      "value": 40.17,
       "signal": "NEUTRAL"
     },
     "ADX": {
-      "value": 59.16,
+      "value": 46.97,
       "signal": "STRONG"
     },
     "SuperTrend": {
@@ -2023,72 +2031,72 @@
     },
     "Aroon": {
       "up": 100.0,
-      "down": 72.0,
+      "down": 80.0,
       "signal": "NEUTRAL"
     },
     "EMA20": {
-      "value": 220.81,
-      "signal": "BUY"
+      "value": 220.8,
+      "signal": "SELL"
     },
     "EMA50": {
-      "value": 234.75,
+      "value": 233.68,
       "signal": "SELL"
     },
     "EMA100": {
-      "value": 255.71,
+      "value": 254.29,
       "signal": "SELL"
     },
     "EMA200": {
-      "value": 286.57,
+      "value": 284.67,
       "signal": "SELL"
     },
     "SMA20": {
-      "value": 215.75,
+      "value": 216.95,
       "signal": "BUY"
     },
     "SMA50": {
-      "value": 234.58,
+      "value": 233.12,
       "signal": "SELL"
     },
     "SMA200": {
-      "value": 287.12,
+      "value": 285.97,
       "signal": "SELL"
     },
     "BollingerBands": {
-      "upper": 225.32,
-      "middle": 215.75,
-      "lower": 206.18,
+      "upper": 225.87,
+      "middle": 216.95,
+      "lower": 208.04,
       "signal": "NEUTRAL"
     },
     "KeltnerChannel": {
-      "upper": 237.92,
-      "middle": 220.81,
-      "lower": 203.69
+      "upper": 237.65,
+      "middle": 220.8,
+      "lower": 203.95
     },
     "DonchianChannel": {
       "upper": 232.32,
       "lower": 203.6
     },
     "ATR": {
-      "value": 7.71
+      "value": 7.21
     },
     "StandardDeviation": {
-      "value": 4.79
+      "value": 4.46
     },
     "OBV": {
-      "value": 120258528,
-      "signal": "BUY"
+      "value": 120183392,
+      "signal": "SELL"
     },
     "CMF": {
-      "value": -0.3249,
+      "value": -0.3239,
       "signal": "SELL"
     },
     "VWAP": {
-      "value": 305.52,
+      "value": 305.16,
       "signal": "SELL"
     },
     "EaseOfMovement": {
-      "value": 176.3643
+      "value": -185.6199
     }
   }
 }
