@@ -1,30 +1,14 @@
 {
   "symbol": "KARURVYSYA",
-  "updated_at": "2026-12-02T08:18:33.102932",
-  "latest_price": 371.1,
-  "final_signal": "NEUTRAL",
+  "updated_at": "2026-12-03T12:56:49.309647",
+  "latest_price": 332.0,
+  "final_signal": "STRONG_BUY",
   "signal_summary": {
-    "buy_signals": 2,
-    "sell_signals": 2,
+    "buy_signals": 6,
+    "sell_signals": 3,
     "total_indicators": 10
   },
   "candles": [
-    {
-      "time": "2025-12-01",
-      "open": 248.0,
-      "high": 256.6000061035156,
-      "low": 248.0,
-      "close": 253.8300018310547,
-      "volume": 3382291
-    },
-    {
-      "time": "2025-12-02",
-      "open": 253.8300018310547,
-      "high": 255.75,
-      "low": 249.39999389648438,
-      "close": 250.74000549316406,
-      "volume": 1446788
-    },
     {
       "time": "2025-12-03",
       "open": 252.89999389648438,
@@ -1968,49 +1952,81 @@
       "low": 367.20001220703125,
       "close": 371.1000061035156,
       "volume": 2923634
+    },
+    {
+      "time": "2026-11-30",
+      "open": 372.0,
+      "high": 377.6499938964844,
+      "low": 351.5,
+      "close": 351.5,
+      "volume": 9434648
+    },
+    {
+      "time": "2026-12-01",
+      "open": 354.45001220703125,
+      "high": 359.70001220703125,
+      "low": 352.1000061035156,
+      "close": 353.79998779296875,
+      "volume": 3021848
+    },
+    {
+      "time": "2026-12-02",
+      "open": 352.8999938964844,
+      "high": 357.3999938964844,
+      "low": 351.0,
+      "close": 352.70001220703125,
+      "volume": 3458584
+    },
+    {
+      "time": "2026-12-03",
+      "open": 353.5,
+      "high": 355.0,
+      "low": 328.8999938964844,
+      "close": 332.0,
+      "volume": 9582711
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 56.67,
-      "signal": "NEUTRAL"
-    },
-    "StochasticRSI": {
-      "value": 25.7,
-      "signal": "NEUTRAL"
-    },
-    "MACD": {
-      "value": 8.03,
-      "signal": "SELL"
-    },
-    "MACD_Histogram": -1.81,
-    "CCI": {
-      "value": 2.26,
-      "signal": "NEUTRAL"
-    },
-    "Williams_R": {
-      "value": -64.23,
-      "signal": "NEUTRAL"
-    },
-    "ROC": {
-      "value": 0.3,
+      "value": 24.53,
       "signal": "BUY"
     },
+    "StochasticRSI": {
+      "value": 0.0,
+      "signal": "BUY"
+    },
+    "MACD": {
+      "value": -0.88,
+      "signal": "SELL"
+    },
+    "MACD_Histogram": -6.08,
+    "CCI": {
+      "value": -172.18,
+      "signal": "BUY"
+    },
+    "Williams_R": {
+      "value": -95.5,
+      "signal": "BUY"
+    },
+    "ROC": {
+      "value": -14.93,
+      "signal": "SELL"
+    },
     "Momentum": {
-      "value": -9.5,
+      "value": -55.0,
       "signal": "SELL"
     },
     "MFI": {
-      "value": 50.08,
+      "value": 20.32,
       "signal": "NEUTRAL"
     },
     "Ultimate_Oscillator": {
-      "value": 44.59,
-      "signal": "NEUTRAL"
+      "value": 26.06,
+      "signal": "BUY"
     },
     "ADX": {
-      "value": 11.69,
-      "signal": "WEAK"
+      "value": 68.13,
+      "signal": "STRONG"
     },
     "SuperTrend": {
       "signal": "BUY"
@@ -2022,73 +2038,73 @@
       "signal": "SELL"
     },
     "Aroon": {
-      "up": 32.0,
-      "down": 92.0,
+      "up": 48.0,
+      "down": 4.0,
       "signal": "NEUTRAL"
     },
     "EMA20": {
-      "value": 371.28,
+      "value": 363.18,
       "signal": "SELL"
     },
     "EMA50": {
-      "value": 356.88,
-      "signal": "BUY"
+      "value": 355.45,
+      "signal": "SELL"
     },
     "EMA100": {
-      "value": 341.74,
-      "signal": "BUY"
+      "value": 342.14,
+      "signal": "SELL"
     },
     "EMA200": {
-      "value": 321.65,
+      "value": 322.28,
       "signal": "BUY"
     },
     "SMA20": {
-      "value": 370.89,
-      "signal": "BUY"
+      "value": 370.83,
+      "signal": "SELL"
     },
     "SMA50": {
-      "value": 349.93,
-      "signal": "BUY"
+      "value": 351.27,
+      "signal": "SELL"
     },
     "SMA200": {
-      "value": 318.42,
+      "value": 318.99,
       "signal": "BUY"
     },
     "BollingerBands": {
-      "upper": 403.19,
-      "middle": 370.89,
-      "lower": 338.6,
-      "signal": "NEUTRAL"
+      "upper": 403.49,
+      "middle": 370.83,
+      "lower": 338.18,
+      "signal": "BUY"
     },
     "KeltnerChannel": {
-      "upper": 397.65,
-      "middle": 371.28,
-      "lower": 344.92
+      "upper": 391.11,
+      "middle": 363.18,
+      "lower": 335.25
     },
     "DonchianChannel": {
       "upper": 397.85,
-      "lower": 336.1
+      "lower": 328.9
     },
     "ATR": {
-      "value": 12.87
+      "value": 13.86
     },
     "StandardDeviation": {
-      "value": 16.15
+      "value": 16.33
     },
     "OBV": {
-      "value": 242426049,
-      "signal": "BUY"
+      "value": 226745203,
+      "signal": "SELL"
     },
     "CMF": {
-      "value": 0.0347,
-      "signal": "BUY"
+      "value": -0.2044,
+      "signal": "SELL"
     },
     "VWAP": {
-      "value": 311.17,
+      "value": 312.59,
       "signal": "BUY"
     },
     "EaseOfMovement": {
-      "value": 283.733
+      "value": -1058.9641
     }
   }
 }
