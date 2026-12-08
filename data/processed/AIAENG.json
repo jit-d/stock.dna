@@ -1,22 +1,14 @@
 {
   "symbol": "AIAENG",
-  "updated_at": "2026-12-06T18:55:32.183263",
-  "latest_price": 3249.6,
-  "final_signal": "NEUTRAL",
+  "updated_at": "2026-12-08T00:05:04.696784",
+  "latest_price": 3205.6,
+  "final_signal": "BUY",
   "signal_summary": {
-    "buy_signals": 2,
+    "buy_signals": 3,
     "sell_signals": 2,
     "total_indicators": 10
   },
   "candles": [
-    {
-      "time": "2025-12-05",
-      "open": 3849.89990234375,
-      "high": 3849.89990234375,
-      "low": 3720.10009765625,
-      "close": 3765.800048828125,
-      "volume": 25066
-    },
     {
       "time": "2025-12-08",
       "open": 3784.39990234375,
@@ -1960,49 +1952,57 @@
       "low": 3240.0,
       "close": 3249.60009765625,
       "volume": 54544
+    },
+    {
+      "time": "2026-12-04",
+      "open": 3252.0,
+      "high": 3274.800048828125,
+      "low": 3192.39990234375,
+      "close": 3205.60009765625,
+      "volume": 44748
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 53.82,
+      "value": 51.64,
       "signal": "NEUTRAL"
     },
     "StochasticRSI": {
-      "value": 60.93,
+      "value": 54.86,
       "signal": "NEUTRAL"
     },
     "MACD": {
-      "value": -67.91,
+      "value": -71.83,
       "signal": "BUY"
     },
-    "MACD_Histogram": 16.75,
+    "MACD_Histogram": 10.27,
     "CCI": {
-      "value": -7.92,
+      "value": -40.28,
       "signal": "NEUTRAL"
     },
     "Williams_R": {
-      "value": -68.46,
-      "signal": "NEUTRAL"
-    },
-    "ROC": {
-      "value": 1.38,
+      "value": -83.31,
       "signal": "BUY"
     },
+    "ROC": {
+      "value": -1.11,
+      "signal": "SELL"
+    },
     "Momentum": {
-      "value": -77.6,
+      "value": -122.4,
       "signal": "SELL"
     },
     "MFI": {
-      "value": 54.5,
+      "value": 62.68,
       "signal": "NEUTRAL"
     },
     "Ultimate_Oscillator": {
-      "value": 45.62,
+      "value": 39.98,
       "signal": "NEUTRAL"
     },
     "ADX": {
-      "value": 25.14,
-      "signal": "STRONG"
+      "value": 16.52,
+      "signal": "WEAK"
     },
     "SuperTrend": {
       "signal": "BUY"
@@ -2011,76 +2011,76 @@
       "signal": "SELL"
     },
     "Parabolic_SAR": {
-      "signal": "BUY"
+      "signal": "SELL"
     },
     "Aroon": {
-      "up": 84.0,
-      "down": 68.0,
+      "up": 88.0,
+      "down": 72.0,
       "signal": "NEUTRAL"
     },
     "EMA20": {
-      "value": 3349.67,
+      "value": 3335.95,
       "signal": "SELL"
     },
     "EMA50": {
-      "value": 3555.62,
+      "value": 3541.89,
       "signal": "SELL"
     },
     "EMA100": {
-      "value": 3794.16,
+      "value": 3781.7,
       "signal": "SELL"
     },
     "EMA200": {
-      "value": 3924.65,
+      "value": 3908.23,
       "signal": "SELL"
     },
     "SMA20": {
-      "value": 3273.39,
+      "value": 3272.68,
       "signal": "SELL"
     },
     "SMA50": {
-      "value": 3555.18,
+      "value": 3540.47,
       "signal": "SELL"
     },
     "SMA200": {
-      "value": 4036.08,
+      "value": 4031.57,
       "signal": "SELL"
     },
     "BollingerBands": {
-      "upper": 3460.03,
-      "middle": 3273.39,
-      "lower": 3086.76,
+      "upper": 3460.23,
+      "middle": 3272.68,
+      "lower": 3085.14,
       "signal": "NEUTRAL"
     },
     "KeltnerChannel": {
-      "upper": 3541.05,
-      "middle": 3349.67,
-      "lower": 3158.29
+      "upper": 3517.6,
+      "middle": 3335.95,
+      "lower": 3154.3
     },
     "DonchianChannel": {
       "upper": 3483.2,
       "lower": 3082.7
     },
     "ATR": {
-      "value": 92.17
+      "value": 93.1
     },
     "StandardDeviation": {
-      "value": 93.32
+      "value": 93.77
     },
     "OBV": {
-      "value": 2774307,
+      "value": 2754795,
       "signal": "SELL"
     },
     "CMF": {
-      "value": -0.1173,
-      "signal": "SELL"
+      "value": 0.0263,
+      "signal": "BUY"
     },
     "VWAP": {
-      "value": 4030.5,
+      "value": 4028.92,
       "signal": "SELL"
     },
     "EaseOfMovement": {
-      "value": 737931.1026
+      "value": 244884.0696
     }
   }
 }
