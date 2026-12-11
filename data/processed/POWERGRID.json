@@ -1,22 +1,14 @@
 {
   "symbol": "POWERGRID",
-  "updated_at": "2026-12-10T01:09:25.048261",
-  "latest_price": 262.6,
-  "final_signal": "SELL",
+  "updated_at": "2026-12-11T03:56:23.415316",
+  "latest_price": 263.9,
+  "final_signal": "BUY",
   "signal_summary": {
-    "buy_signals": 1,
-    "sell_signals": 3,
+    "buy_signals": 3,
+    "sell_signals": 2,
     "total_indicators": 10
   },
   "candles": [
-    {
-      "time": "2025-12-10",
-      "open": 264.8999938964844,
-      "high": 267.25,
-      "low": 264.29998779296875,
-      "close": 265.5,
-      "volume": 7157092
-    },
     {
       "time": "2025-12-11",
       "open": 264.25,
@@ -1968,48 +1960,64 @@
       "low": 262.6000061035156,
       "close": 262.6000061035156,
       "volume": 9491342
+    },
+    {
+      "time": "2026-12-09",
+      "open": 263.79998779296875,
+      "high": 269.0,
+      "low": 263.3999938964844,
+      "close": 269.0,
+      "volume": 11823351
+    },
+    {
+      "time": "2026-12-10",
+      "open": 271.0,
+      "high": 271.0,
+      "low": 263.04998779296875,
+      "close": 263.8999938964844,
+      "volume": 19069975
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 54.2,
+      "value": 49.5,
       "signal": "NEUTRAL"
     },
     "StochasticRSI": {
-      "value": 32.56,
-      "signal": "NEUTRAL"
+      "value": 10.67,
+      "signal": "BUY"
     },
     "MACD": {
-      "value": 1.68,
+      "value": 1.55,
       "signal": "SELL"
     },
-    "MACD_Histogram": -0.66,
+    "MACD_Histogram": -0.55,
     "CCI": {
-      "value": -15.98,
+      "value": 17.79,
       "signal": "NEUTRAL"
     },
     "Williams_R": {
-      "value": -75.0,
+      "value": -79.58,
       "signal": "NEUTRAL"
     },
     "ROC": {
-      "value": -0.72,
+      "value": -0.36,
       "signal": "SELL"
     },
     "Momentum": {
-      "value": -2.25,
+      "value": -3.05,
       "signal": "SELL"
     },
     "MFI": {
-      "value": 49.7,
+      "value": 48.04,
       "signal": "NEUTRAL"
     },
     "Ultimate_Oscillator": {
-      "value": 44.35,
+      "value": 38.13,
       "signal": "NEUTRAL"
     },
     "ADX": {
-      "value": 31.96,
+      "value": 35.92,
       "signal": "STRONG"
     },
     "SuperTrend": {
@@ -2022,73 +2030,73 @@
       "signal": "SELL"
     },
     "Aroon": {
-      "up": 24.0,
-      "down": 84.0,
-      "signal": "SELL"
+      "up": 32.0,
+      "down": 92.0,
+      "signal": "NEUTRAL"
     },
     "EMA20": {
-      "value": 264.39,
+      "value": 264.74,
       "signal": "SELL"
     },
     "EMA50": {
-      "value": 263.11,
-      "signal": "SELL"
+      "value": 263.36,
+      "signal": "BUY"
     },
     "EMA100": {
-      "value": 266.99,
+      "value": 266.97,
       "signal": "SELL"
     },
     "EMA200": {
-      "value": 272.08,
+      "value": 271.9,
       "signal": "SELL"
     },
     "SMA20": {
-      "value": 264.5,
+      "value": 265.06,
       "signal": "SELL"
     },
     "SMA50": {
-      "value": 259.16,
+      "value": 259.1,
       "signal": "BUY"
     },
     "SMA200": {
-      "value": 282.03,
+      "value": 281.76,
       "signal": "SELL"
     },
     "BollingerBands": {
-      "upper": 274.87,
-      "middle": 264.5,
-      "lower": 254.12,
+      "upper": 275.15,
+      "middle": 265.06,
+      "lower": 254.96,
       "signal": "NEUTRAL"
     },
     "KeltnerChannel": {
-      "upper": 277.78,
-      "middle": 264.39,
-      "lower": 251.0
+      "upper": 278.21,
+      "middle": 264.74,
+      "lower": 251.27
     },
     "DonchianChannel": {
       "upper": 283.0,
       "lower": 255.1
     },
     "ATR": {
-      "value": 7.0
+      "value": 7.25
     },
     "StandardDeviation": {
-      "value": 5.19
+      "value": 5.05
     },
     "OBV": {
-      "value": 30188111,
+      "value": 32456761,
       "signal": "SELL"
     },
     "CMF": {
-      "value": -0.0659,
+      "value": -0.0384,
       "signal": "SELL"
     },
     "VWAP": {
-      "value": 280.9,
+      "value": 280.79,
       "signal": "SELL"
     },
     "EaseOfMovement": {
-      "value": 14.0778
+      "value": 5.8895
     }
   }
 }

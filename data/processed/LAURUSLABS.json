@@ -1,22 +1,14 @@
 {
   "symbol": "LAURUSLABS",
-  "updated_at": "2026-12-10T01:09:10.789706",
-  "latest_price": 2750.0,
-  "final_signal": "SELL",
+  "updated_at": "2026-12-11T03:56:15.685573",
+  "latest_price": 2740.0,
+  "final_signal": "NEUTRAL",
   "signal_summary": {
     "buy_signals": 4,
-    "sell_signals": 6,
+    "sell_signals": 4,
     "total_indicators": 10
   },
   "candles": [
-    {
-      "time": "2025-12-10",
-      "open": 1024.0,
-      "high": 1035.9000244140625,
-      "low": 1015.7999877929688,
-      "close": 1018.4000244140625,
-      "volume": 1186441
-    },
     {
       "time": "2025-12-11",
       "open": 1021.7999877929688,
@@ -1968,48 +1960,64 @@
       "low": 2725.10009765625,
       "close": 2750.0,
       "volume": 1961138
+    },
+    {
+      "time": "2026-12-09",
+      "open": 2740.0,
+      "high": 2750.199951171875,
+      "low": 2680.0,
+      "close": 2715.5,
+      "volume": 3104219
+    },
+    {
+      "time": "2026-12-10",
+      "open": 2726.0,
+      "high": 2757.10009765625,
+      "low": 2715.0,
+      "close": 2740.0,
+      "volume": 1609171
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 81.71,
+      "value": 82.07,
       "signal": "SELL"
     },
     "StochasticRSI": {
-      "value": 92.95,
+      "value": 93.79,
       "signal": "SELL"
     },
     "MACD": {
-      "value": 123.5,
+      "value": 129.35,
       "signal": "BUY"
     },
-    "MACD_Histogram": 21.78,
+    "MACD_Histogram": 18.14,
     "CCI": {
-      "value": 185.78,
+      "value": 131.71,
       "signal": "SELL"
     },
     "Williams_R": {
-      "value": -5.28,
+      "value": -7.47,
       "signal": "SELL"
     },
     "ROC": {
-      "value": 19.25,
+      "value": 15.58,
       "signal": "BUY"
     },
     "Momentum": {
-      "value": 379.3,
+      "value": 235.0,
       "signal": "BUY"
     },
     "MFI": {
-      "value": 81.48,
-      "signal": "SELL"
+      "value": 77.64,
+      "signal": "NEUTRAL"
     },
     "Ultimate_Oscillator": {
-      "value": 76.48,
+      "value": 76.1,
       "signal": "SELL"
     },
     "ADX": {
-      "value": 70.61,
+      "value": 70.02,
       "signal": "STRONG"
     },
     "SuperTrend": {
@@ -2022,73 +2030,73 @@
       "signal": "BUY"
     },
     "Aroon": {
-      "up": 4.0,
-      "down": 64.0,
-      "signal": "NEUTRAL"
+      "up": 12.0,
+      "down": 72.0,
+      "signal": "SELL"
     },
     "EMA20": {
-      "value": 2486.91,
+      "value": 2530.71,
       "signal": "BUY"
     },
     "EMA50": {
-      "value": 2291.29,
+      "value": 2324.87,
       "signal": "BUY"
     },
     "EMA100": {
-      "value": 2063.85,
+      "value": 2089.89,
       "signal": "BUY"
     },
     "EMA200": {
-      "value": 1769.75,
+      "value": 1788.79,
       "signal": "BUY"
     },
     "SMA20": {
-      "value": 2466.98,
+      "value": 2495.6,
       "signal": "BUY"
     },
     "SMA50": {
-      "value": 2248.93,
+      "value": 2277.37,
       "signal": "BUY"
     },
     "SMA200": {
-      "value": 1627.9,
+      "value": 1645.06,
       "signal": "BUY"
     },
     "BollingerBands": {
-      "upper": 2743.98,
-      "middle": 2466.98,
-      "lower": 2189.98,
-      "signal": "SELL"
+      "upper": 2812.45,
+      "middle": 2495.6,
+      "lower": 2178.76,
+      "signal": "NEUTRAL"
     },
     "KeltnerChannel": {
-      "upper": 2668.72,
-      "middle": 2486.91,
-      "lower": 2305.1
+      "upper": 2702.64,
+      "middle": 2530.71,
+      "lower": 2358.78
     },
     "DonchianChannel": {
       "upper": 2776.6,
       "lower": 2190.0
     },
     "ATR": {
-      "value": 79.78
+      "value": 80.52
     },
     "StandardDeviation": {
-      "value": 138.5
+      "value": 158.42
     },
     "OBV": {
-      "value": 73005284,
-      "signal": "SELL"
+      "value": 70323795,
+      "signal": "BUY"
     },
     "CMF": {
-      "value": 0.2241,
+      "value": 0.2519,
       "signal": "BUY"
     },
     "VWAP": {
-      "value": 1586.05,
+      "value": 1597.24,
       "signal": "BUY"
     },
     "EaseOfMovement": {
-      "value": 110825.3728
+      "value": 105539.1218
     }
   }
 }
