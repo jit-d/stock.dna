@@ -1,22 +1,14 @@
 {
   "symbol": "CEATLTD",
-  "updated_at": "2026-12-12T03:46:55.944953",
-  "latest_price": 3570.1,
+  "updated_at": "2026-12-13T02:24:44.139143",
+  "latest_price": 3715.5,
   "final_signal": "BUY",
   "signal_summary": {
-    "buy_signals": 3,
-    "sell_signals": 1,
+    "buy_signals": 4,
+    "sell_signals": 3,
     "total_indicators": 10
   },
   "candles": [
-    {
-      "time": "2025-12-12",
-      "open": 3809.199951171875,
-      "high": 3811.10009765625,
-      "low": 3716.5,
-      "close": 3730.5,
-      "volume": 60506
-    },
     {
       "time": "2025-12-15",
       "open": 3750.0,
@@ -1968,48 +1960,56 @@
       "low": 3501.10009765625,
       "close": 3570.10009765625,
       "volume": 55068
+    },
+    {
+      "time": "2026-12-11",
+      "open": 3566.199951171875,
+      "high": 3728.39990234375,
+      "low": 3529.0,
+      "close": 3715.5,
+      "volume": 328747
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 52.45,
+      "value": 61.89,
       "signal": "NEUTRAL"
     },
     "StochasticRSI": {
-      "value": 26.18,
+      "value": 74.36,
       "signal": "NEUTRAL"
     },
     "MACD": {
-      "value": 40.13,
+      "value": 51.93,
+      "signal": "BUY"
+    },
+    "MACD_Histogram": 2.58,
+    "CCI": {
+      "value": 241.11,
       "signal": "SELL"
     },
-    "MACD_Histogram": -8.58,
-    "CCI": {
-      "value": 35.98,
-      "signal": "NEUTRAL"
-    },
     "Williams_R": {
-      "value": -52.25,
-      "signal": "NEUTRAL"
+      "value": -4.55,
+      "signal": "SELL"
     },
     "ROC": {
-      "value": 2.22,
+      "value": 3.8,
       "signal": "BUY"
     },
     "Momentum": {
-      "value": 30.4,
+      "value": 163.3,
       "signal": "BUY"
     },
     "MFI": {
-      "value": 63.61,
+      "value": 70.59,
       "signal": "NEUTRAL"
     },
     "Ultimate_Oscillator": {
-      "value": 45.81,
+      "value": 55.41,
       "signal": "NEUTRAL"
     },
     "ADX": {
-      "value": 25.42,
+      "value": 40.53,
       "signal": "STRONG"
     },
     "SuperTrend": {
@@ -2019,76 +2019,76 @@
       "signal": "BUY"
     },
     "Parabolic_SAR": {
-      "signal": "SELL"
+      "signal": "BUY"
     },
     "Aroon": {
-      "up": 48.0,
-      "down": 100.0,
-      "signal": "NEUTRAL"
+      "up": 4.0,
+      "down": 96.0,
+      "signal": "SELL"
     },
     "EMA20": {
-      "value": 3508.22,
+      "value": 3527.96,
       "signal": "BUY"
     },
     "EMA50": {
-      "value": 3448.45,
+      "value": 3458.93,
       "signal": "BUY"
     },
     "EMA100": {
-      "value": 3442.09,
+      "value": 3448.19,
       "signal": "BUY"
     },
     "EMA200": {
-      "value": 3485.1,
+      "value": 3495.42,
       "signal": "BUY"
     },
     "SMA20": {
-      "value": 3535.68,
+      "value": 3543.88,
       "signal": "BUY"
     },
     "SMA50": {
-      "value": 3380.62,
+      "value": 3389.44,
       "signal": "BUY"
     },
     "SMA200": {
-      "value": 3457.22,
+      "value": 3456.39,
       "signal": "BUY"
     },
     "BollingerBands": {
-      "upper": 3594.4,
-      "middle": 3535.68,
-      "lower": 3476.96,
-      "signal": "NEUTRAL"
+      "upper": 3641.84,
+      "middle": 3543.88,
+      "lower": 3445.91,
+      "signal": "SELL"
     },
     "KeltnerChannel": {
-      "upper": 3698.36,
-      "middle": 3508.22,
-      "lower": 3318.08
+      "upper": 3732.42,
+      "middle": 3527.96,
+      "lower": 3323.5
     },
     "DonchianChannel": {
-      "upper": 3707.0,
+      "upper": 3728.4,
       "lower": 3445.0
     },
     "ATR": {
-      "value": 103.79
+      "value": 112.01
     },
     "StandardDeviation": {
-      "value": 29.36
+      "value": 48.98
     },
     "OBV": {
-      "value": 2732007,
+      "value": 3000248,
       "signal": "BUY"
     },
     "CMF": {
-      "value": -0.2605,
+      "value": -0.0352,
       "signal": "SELL"
     },
     "VWAP": {
-      "value": 3570.14,
-      "signal": "SELL"
+      "value": 3570.68,
+      "signal": "BUY"
     },
     "EaseOfMovement": {
-      "value": -358435.897
+      "value": -176892.4856
     }
   }
 }

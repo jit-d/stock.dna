@@ -1,22 +1,14 @@
 {
   "symbol": "NATCOPHARM",
-  "updated_at": "2026-12-12T03:47:27.766049",
-  "latest_price": 812.5,
-  "final_signal": "BUY",
+  "updated_at": "2026-12-13T02:25:04.334319",
+  "latest_price": 808.9,
+  "final_signal": "NEUTRAL",
   "signal_summary": {
-    "buy_signals": 3,
-    "sell_signals": 1,
+    "buy_signals": 2,
+    "sell_signals": 2,
     "total_indicators": 10
   },
   "candles": [
-    {
-      "time": "2025-12-12",
-      "open": 914.7999877929688,
-      "high": 924.3499755859375,
-      "low": 901.0499877929688,
-      "close": 905.6500244140625,
-      "volume": 1394378
-    },
     {
       "time": "2025-12-15",
       "open": 905.6500244140625,
@@ -1968,49 +1960,57 @@
       "low": 810.0,
       "close": 812.5,
       "volume": 155112
+    },
+    {
+      "time": "2026-12-11",
+      "open": 813.5,
+      "high": 817.4000244140625,
+      "low": 805.0,
+      "close": 808.9000244140625,
+      "volume": 181145
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 43.19,
+      "value": 45.87,
       "signal": "NEUTRAL"
     },
     "StochasticRSI": {
-      "value": 23.08,
-      "signal": "NEUTRAL"
-    },
-    "MACD": {
-      "value": 2.83,
-      "signal": "BUY"
-    },
-    "MACD_Histogram": 1.14,
-    "CCI": {
-      "value": 28.92,
-      "signal": "NEUTRAL"
-    },
-    "Williams_R": {
-      "value": -51.48,
-      "signal": "NEUTRAL"
-    },
-    "ROC": {
-      "value": 0.74,
-      "signal": "BUY"
-    },
-    "Momentum": {
-      "value": 13.15,
-      "signal": "BUY"
-    },
-    "MFI": {
-      "value": 56.34,
-      "signal": "NEUTRAL"
-    },
-    "Ultimate_Oscillator": {
       "value": 39.29,
       "signal": "NEUTRAL"
     },
+    "MACD": {
+      "value": 2.34,
+      "signal": "BUY"
+    },
+    "MACD_Histogram": 0.52,
+    "CCI": {
+      "value": -27.53,
+      "signal": "NEUTRAL"
+    },
+    "Williams_R": {
+      "value": -59.44,
+      "signal": "NEUTRAL"
+    },
+    "ROC": {
+      "value": 1.01,
+      "signal": "BUY"
+    },
+    "Momentum": {
+      "value": 9.15,
+      "signal": "BUY"
+    },
+    "MFI": {
+      "value": 49.15,
+      "signal": "NEUTRAL"
+    },
+    "Ultimate_Oscillator": {
+      "value": 42.73,
+      "signal": "NEUTRAL"
+    },
     "ADX": {
-      "value": 32.52,
-      "signal": "STRONG"
+      "value": 15.9,
+      "signal": "WEAK"
     },
     "SuperTrend": {
       "signal": "BUY"
@@ -2022,73 +2022,73 @@
       "signal": "SELL"
     },
     "Aroon": {
-      "up": 72.0,
-      "down": 76.0,
+      "up": 76.0,
+      "down": 80.0,
       "signal": "NEUTRAL"
     },
     "EMA20": {
-      "value": 810.29,
-      "signal": "BUY"
+      "value": 810.16,
+      "signal": "SELL"
     },
     "EMA50": {
-      "value": 815.06,
+      "value": 814.82,
       "signal": "SELL"
     },
     "EMA100": {
-      "value": 842.5,
+      "value": 841.83,
       "signal": "SELL"
     },
     "EMA200": {
-      "value": 878.24,
+      "value": 877.51,
       "signal": "SELL"
     },
     "SMA20": {
       "value": 812.12,
-      "signal": "BUY"
+      "signal": "SELL"
     },
     "SMA50": {
-      "value": 804.16,
+      "value": 803.9,
       "signal": "BUY"
     },
     "SMA200": {
-      "value": 923.99,
+      "value": 923.61,
       "signal": "SELL"
     },
     "BollingerBands": {
       "upper": 829.06,
       "middle": 812.12,
-      "lower": 795.18,
+      "lower": 795.19,
       "signal": "NEUTRAL"
     },
     "KeltnerChannel": {
-      "upper": 850.63,
-      "middle": 810.29,
-      "lower": 769.96
+      "upper": 849.39,
+      "middle": 810.16,
+      "lower": 770.93
     },
     "DonchianChannel": {
       "upper": 881.8,
       "lower": 780.0
     },
     "ATR": {
-      "value": 14.69
+      "value": 14.03
     },
     "StandardDeviation": {
       "value": 8.47
     },
     "OBV": {
-      "value": 50395981,
+      "value": 50234366,
       "signal": "SELL"
     },
     "CMF": {
-      "value": -0.1942,
+      "value": -0.1709,
       "signal": "SELL"
     },
     "VWAP": {
-      "value": 927.53,
+      "value": 927.55,
       "signal": "SELL"
     },
     "EaseOfMovement": {
-      "value": 2157.3384
+      "value": -3480.4321
     }
   }
 }

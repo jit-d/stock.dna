@@ -1,22 +1,14 @@
 {
   "symbol": "JMFINANCIL",
-  "updated_at": "2026-12-12T03:47:18.589719",
-  "latest_price": 108.18,
+  "updated_at": "2026-12-13T02:24:58.326992",
+  "latest_price": 109.79,
   "final_signal": "NEUTRAL",
   "signal_summary": {
-    "buy_signals": 3,
-    "sell_signals": 3,
+    "buy_signals": 2,
+    "sell_signals": 2,
     "total_indicators": 10
   },
   "candles": [
-    {
-      "time": "2025-12-12",
-      "open": 143.52999877929688,
-      "high": 146.91000366210938,
-      "low": 142.67999267578125,
-      "close": 146.1999969482422,
-      "volume": 2974275
-    },
     {
       "time": "2025-12-15",
       "open": 146.1999969482422,
@@ -1968,49 +1960,57 @@
       "low": 106.8499984741211,
       "close": 108.18000030517578,
       "volume": 1537329
+    },
+    {
+      "time": "2026-12-11",
+      "open": 107.75,
+      "high": 110.9000015258789,
+      "low": 106.0,
+      "close": 109.79000091552734,
+      "volume": 3139233
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 38.23,
+      "value": 45.5,
       "signal": "NEUTRAL"
     },
     "StochasticRSI": {
-      "value": 31.02,
+      "value": 50.77,
       "signal": "NEUTRAL"
     },
     "MACD": {
-      "value": -1.67,
-      "signal": "SELL"
-    },
-    "MACD_Histogram": -0.05,
-    "CCI": {
-      "value": -112.06,
+      "value": -1.52,
       "signal": "BUY"
+    },
+    "MACD_Histogram": 0.08,
+    "CCI": {
+      "value": -79.04,
+      "signal": "NEUTRAL"
     },
     "Williams_R": {
-      "value": -81.37,
-      "signal": "BUY"
+      "value": -52.57,
+      "signal": "NEUTRAL"
     },
     "ROC": {
-      "value": -2.09,
-      "signal": "SELL"
+      "value": 0.11,
+      "signal": "BUY"
     },
     "Momentum": {
-      "value": -3.64,
+      "value": -3.14,
       "signal": "SELL"
     },
     "MFI": {
-      "value": 31.28,
+      "value": 42.21,
       "signal": "NEUTRAL"
     },
     "Ultimate_Oscillator": {
-      "value": 42.31,
+      "value": 49.25,
       "signal": "NEUTRAL"
     },
     "ADX": {
-      "value": 36.59,
-      "signal": "STRONG"
+      "value": 11.83,
+      "signal": "WEAK"
     },
     "SuperTrend": {
       "signal": "BUY"
@@ -2022,73 +2022,73 @@
       "signal": "SELL"
     },
     "Aroon": {
-      "up": 84.0,
-      "down": 92.0,
+      "up": 88.0,
+      "down": 96.0,
       "signal": "NEUTRAL"
     },
     "EMA20": {
-      "value": 110.45,
+      "value": 110.38,
       "signal": "SELL"
     },
     "EMA50": {
-      "value": 114.11,
+      "value": 113.94,
       "signal": "SELL"
     },
     "EMA100": {
-      "value": 118.51,
+      "value": 118.34,
       "signal": "SELL"
     },
     "EMA200": {
-      "value": 124.13,
+      "value": 123.96,
       "signal": "SELL"
     },
     "SMA20": {
-      "value": 110.9,
+      "value": 110.64,
       "signal": "SELL"
     },
     "SMA50": {
-      "value": 114.32,
+      "value": 114.01,
       "signal": "SELL"
     },
     "SMA200": {
-      "value": 124.48,
+      "value": 124.34,
       "signal": "SELL"
     },
     "BollingerBands": {
-      "upper": 115.23,
-      "middle": 110.9,
-      "lower": 106.58,
+      "upper": 114.54,
+      "middle": 110.64,
+      "lower": 106.74,
       "signal": "NEUTRAL"
     },
     "KeltnerChannel": {
-      "upper": 115.5,
-      "middle": 110.45,
-      "lower": 105.4
+      "upper": 115.69,
+      "middle": 110.38,
+      "lower": 105.07
     },
     "DonchianChannel": {
-      "upper": 116.01,
-      "lower": 106.85
+      "upper": 115.99,
+      "lower": 106.0
     },
     "ATR": {
-      "value": 2.61
+      "value": 2.79
     },
     "StandardDeviation": {
-      "value": 2.16
+      "value": 1.95
     },
     "OBV": {
-      "value": 66612237,
-      "signal": "SELL"
+      "value": 69783761,
+      "signal": "BUY"
     },
     "CMF": {
-      "value": -0.1561,
+      "value": -0.1015,
       "signal": "SELL"
     },
     "VWAP": {
-      "value": 127.95,
+      "value": 127.79,
       "signal": "SELL"
     },
     "EaseOfMovement": {
-      "value": -28.4166
+      "value": -18.5357
     }
   }
 }

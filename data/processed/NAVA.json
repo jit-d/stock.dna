@@ -1,22 +1,14 @@
 {
   "symbol": "NAVA",
-  "updated_at": "2026-12-12T03:47:28.353286",
-  "latest_price": 540.55,
-  "final_signal": "NEUTRAL",
+  "updated_at": "2026-12-13T02:25:04.585167",
+  "latest_price": 542.9,
+  "final_signal": "STRONG_BUY",
   "signal_summary": {
-    "buy_signals": 2,
-    "sell_signals": 2,
+    "buy_signals": 4,
+    "sell_signals": 1,
     "total_indicators": 10
   },
   "candles": [
-    {
-      "time": "2025-12-12",
-      "open": 572.4000244140625,
-      "high": 574.2000122070312,
-      "low": 559.0999755859375,
-      "close": 564.4500122070312,
-      "volume": 264109
-    },
     {
       "time": "2025-12-15",
       "open": 561.7999877929688,
@@ -1968,49 +1960,57 @@
       "low": 536.4500122070312,
       "close": 540.5499877929688,
       "volume": 129034
+    },
+    {
+      "time": "2026-12-11",
+      "open": 539.0,
+      "high": 547.7000122070312,
+      "low": 535.0999755859375,
+      "close": 542.9000244140625,
+      "volume": 123787
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 54.48,
+      "value": 36.93,
       "signal": "NEUTRAL"
     },
     "StochasticRSI": {
-      "value": 55.95,
-      "signal": "NEUTRAL"
+      "value": 0.0,
+      "signal": "BUY"
     },
     "MACD": {
-      "value": 0.97,
+      "value": 1.07,
       "signal": "SELL"
     },
-    "MACD_Histogram": -0.37,
+    "MACD_Histogram": -0.22,
     "CCI": {
-      "value": -29.17,
+      "value": -26.28,
       "signal": "NEUTRAL"
     },
     "Williams_R": {
-      "value": -61.03,
+      "value": -54.34,
       "signal": "NEUTRAL"
     },
     "ROC": {
-      "value": -1.74,
+      "value": -1.46,
       "signal": "SELL"
     },
     "Momentum": {
-      "value": -3.7,
-      "signal": "SELL"
+      "value": 4.3,
+      "signal": "BUY"
     },
     "MFI": {
-      "value": 67.25,
+      "value": 41.5,
       "signal": "NEUTRAL"
     },
     "Ultimate_Oscillator": {
-      "value": 49.97,
+      "value": 44.4,
       "signal": "NEUTRAL"
     },
     "ADX": {
-      "value": 32.95,
-      "signal": "STRONG"
+      "value": 8.62,
+      "signal": "WEAK"
     },
     "SuperTrend": {
       "signal": "BUY"
@@ -2022,73 +2022,73 @@
       "signal": "SELL"
     },
     "Aroon": {
-      "up": 80.0,
-      "down": 100.0,
+      "up": 84.0,
+      "down": 60.0,
       "signal": "NEUTRAL"
     },
     "EMA20": {
-      "value": 540.24,
+      "value": 540.49,
       "signal": "BUY"
     },
     "EMA50": {
-      "value": 541.87,
-      "signal": "SELL"
+      "value": 541.92,
+      "signal": "BUY"
     },
     "EMA100": {
-      "value": 552.16,
+      "value": 552.02,
       "signal": "SELL"
     },
     "EMA200": {
-      "value": 563.95,
+      "value": 564.26,
       "signal": "SELL"
     },
     "SMA20": {
-      "value": 545.71,
+      "value": 544.15,
       "signal": "SELL"
     },
     "SMA50": {
-      "value": 537.14,
+      "value": 537.06,
       "signal": "BUY"
     },
     "SMA200": {
-      "value": 578.87,
+      "value": 578.79,
       "signal": "SELL"
     },
     "BollingerBands": {
-      "upper": 571.58,
-      "middle": 545.71,
-      "lower": 519.85,
+      "upper": 566.49,
+      "middle": 544.15,
+      "lower": 521.82,
       "signal": "NEUTRAL"
     },
     "KeltnerChannel": {
-      "upper": 580.3,
-      "middle": 540.24,
-      "lower": 500.17
+      "upper": 576.59,
+      "middle": 540.49,
+      "lower": 504.4
     },
     "DonchianChannel": {
-      "upper": 597.0,
+      "upper": 582.0,
       "lower": 520.95
     },
     "ATR": {
-      "value": 19.16
+      "value": 16.47
     },
     "StandardDeviation": {
-      "value": 12.93
+      "value": 11.17
     },
     "OBV": {
-      "value": 34073921,
-      "signal": "SELL"
+      "value": 33933599,
+      "signal": "BUY"
     },
     "CMF": {
-      "value": 0.0525,
+      "value": 0.0518,
       "signal": "BUY"
     },
     "VWAP": {
-      "value": 615.49,
+      "value": 615.52,
       "signal": "SELL"
     },
     "EaseOfMovement": {
-      "value": -3141.1101
+      "value": -7427.7425
     }
   }
 }
