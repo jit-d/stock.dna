@@ -1,22 +1,14 @@
 {
   "symbol": "CEMPRO",
-  "updated_at": "2026-12-18T16:30:53.356297",
-  "latest_price": 1310.2,
+  "updated_at": "2026-12-19T15:37:50.757999",
+  "latest_price": 1392.8,
   "final_signal": "BUY",
   "signal_summary": {
-    "buy_signals": 3,
-    "sell_signals": 1,
+    "buy_signals": 4,
+    "sell_signals": 2,
     "total_indicators": 10
   },
   "candles": [
-    {
-      "time": "2025-12-17",
-      "open": 815.0,
-      "high": 818.7000122070312,
-      "low": 793.0,
-      "close": 795.5,
-      "volume": 149395
-    },
     {
       "time": "2025-12-18",
       "open": 795.0,
@@ -1983,50 +1975,58 @@
       "high": 1323.800048828125,
       "low": 1289.5999755859375,
       "close": 1310.199951171875,
-      "volume": 99891
+      "volume": 99900
+    },
+    {
+      "time": "2026-12-18",
+      "open": 1305.0999755859375,
+      "high": 1408.0,
+      "low": 1305.0999755859375,
+      "close": 1392.800048828125,
+      "volume": 1160933
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 35.41,
+      "value": 60.99,
       "signal": "NEUTRAL"
     },
     "StochasticRSI": {
-      "value": 41.98,
-      "signal": "NEUTRAL"
-    },
-    "MACD": {
-      "value": -2.21,
+      "value": 100.0,
       "signal": "SELL"
     },
-    "MACD_Histogram": -1.63,
+    "MACD": {
+      "value": 5.7,
+      "signal": "BUY"
+    },
+    "MACD_Histogram": 5.03,
     "CCI": {
-      "value": -17.85,
+      "value": 55.33,
       "signal": "NEUTRAL"
     },
     "Williams_R": {
-      "value": -56.06,
-      "signal": "NEUTRAL"
-    },
-    "ROC": {
-      "value": -0.52,
+      "value": -7.8,
       "signal": "SELL"
     },
+    "ROC": {
+      "value": 5.17,
+      "signal": "BUY"
+    },
     "Momentum": {
-      "value": 22.7,
+      "value": 111.2,
       "signal": "BUY"
     },
     "MFI": {
-      "value": 26.08,
+      "value": 57.5,
       "signal": "NEUTRAL"
     },
     "Ultimate_Oscillator": {
-      "value": 61.69,
+      "value": 67.35,
       "signal": "NEUTRAL"
     },
     "ADX": {
-      "value": 42.77,
-      "signal": "STRONG"
+      "value": 17.54,
+      "signal": "WEAK"
     },
     "SuperTrend": {
       "signal": "BUY"
@@ -2038,73 +2038,73 @@
       "signal": "BUY"
     },
     "Aroon": {
-      "up": 68.0,
-      "down": 28.0,
+      "up": 72.0,
+      "down": 32.0,
       "signal": "NEUTRAL"
     },
     "EMA20": {
-      "value": 1298.86,
+      "value": 1307.8,
       "signal": "BUY"
     },
     "EMA50": {
-      "value": 1287.43,
+      "value": 1291.56,
       "signal": "BUY"
     },
     "EMA100": {
-      "value": 1250.94,
+      "value": 1253.73,
       "signal": "BUY"
     },
     "EMA200": {
-      "value": 1148.68,
+      "value": 1150.82,
       "signal": "BUY"
     },
     "SMA20": {
-      "value": 1322.47,
-      "signal": "SELL"
+      "value": 1323.19,
+      "signal": "BUY"
     },
     "SMA50": {
-      "value": 1267.5,
+      "value": 1272.16,
       "signal": "BUY"
     },
     "SMA200": {
-      "value": 1104.85,
+      "value": 1108.86,
       "signal": "BUY"
     },
     "BollingerBands": {
-      "upper": 1456.43,
-      "middle": 1322.47,
-      "lower": 1188.51,
+      "upper": 1458.48,
+      "middle": 1323.19,
+      "lower": 1187.89,
       "signal": "NEUTRAL"
     },
     "KeltnerChannel": {
-      "upper": 1403.08,
-      "middle": 1298.86,
-      "lower": 1194.64
+      "upper": 1416.59,
+      "middle": 1307.8,
+      "lower": 1199.01
     },
     "DonchianChannel": {
       "upper": 1457.2,
       "lower": 1213.1
     },
     "ATR": {
-      "value": 50.59
+      "value": 49.08
     },
     "StandardDeviation": {
-      "value": 66.98
+      "value": 67.65
     },
     "OBV": {
-      "value": 58705205,
-      "signal": "SELL"
+      "value": 60073520,
+      "signal": "BUY"
     },
     "CMF": {
-      "value": 0.0925,
+      "value": 0.2005,
       "signal": "BUY"
     },
     "VWAP": {
-      "value": 1007.31,
+      "value": 1010.06,
       "signal": "BUY"
     },
     "EaseOfMovement": {
-      "value": -222714.2571
+      "value": -100445.9063
     }
   }
 }

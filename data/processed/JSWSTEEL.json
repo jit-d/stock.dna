@@ -1,22 +1,14 @@
 {
   "symbol": "JSWSTEEL",
-  "updated_at": "2026-12-18T16:31:09.139010",
-  "latest_price": 1312.4,
-  "final_signal": "NEUTRAL",
+  "updated_at": "2026-12-19T15:38:15.089713",
+  "latest_price": 1325.4,
+  "final_signal": "BUY",
   "signal_summary": {
-    "buy_signals": 2,
-    "sell_signals": 2,
+    "buy_signals": 3,
+    "sell_signals": 1,
     "total_indicators": 10
   },
   "candles": [
-    {
-      "time": "2025-12-17",
-      "open": 1088.300048828125,
-      "high": 1093.699951171875,
-      "low": 1075.5999755859375,
-      "close": 1079.300048828125,
-      "volume": 1781774
-    },
     {
       "time": "2025-12-18",
       "open": 1079.0,
@@ -1983,49 +1975,57 @@
       "high": 1321.0999755859375,
       "low": 1295.5,
       "close": 1312.4000244140625,
-      "volume": 1455302
+      "volume": 1455471
+    },
+    {
+      "time": "2026-12-18",
+      "open": 1317.699951171875,
+      "high": 1325.4000244140625,
+      "low": 1307.0999755859375,
+      "close": 1325.4000244140625,
+      "volume": 2048273
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 47.37,
+      "value": 47.93,
       "signal": "NEUTRAL"
     },
     "StochasticRSI": {
-      "value": 44.95,
+      "value": 47.0,
       "signal": "NEUTRAL"
     },
     "MACD": {
-      "value": 2.61,
+      "value": 2.99,
       "signal": "SELL"
     },
-    "MACD_Histogram": -4.63,
+    "MACD_Histogram": -3.4,
     "CCI": {
-      "value": -59.4,
+      "value": -3.74,
       "signal": "NEUTRAL"
     },
     "Williams_R": {
-      "value": -71.51,
+      "value": -52.23,
       "signal": "NEUTRAL"
     },
     "ROC": {
-      "value": -1.57,
-      "signal": "SELL"
+      "value": 0.22,
+      "signal": "BUY"
     },
     "Momentum": {
-      "value": -5.9,
-      "signal": "SELL"
+      "value": 21.8,
+      "signal": "BUY"
     },
     "MFI": {
-      "value": 67.72,
+      "value": 58.22,
       "signal": "NEUTRAL"
     },
     "Ultimate_Oscillator": {
-      "value": 48.36,
+      "value": 49.31,
       "signal": "NEUTRAL"
     },
     "ADX": {
-      "value": 2.38,
+      "value": 2.89,
       "signal": "WEAK"
     },
     "SuperTrend": {
@@ -2038,73 +2038,73 @@
       "signal": "SELL"
     },
     "Aroon": {
-      "up": 100.0,
-      "down": 68.0,
+      "up": 32.0,
+      "down": 72.0,
       "signal": "NEUTRAL"
     },
     "EMA20": {
-      "value": 1318.15,
-      "signal": "SELL"
+      "value": 1318.84,
+      "signal": "BUY"
     },
     "EMA50": {
-      "value": 1303.81,
+      "value": 1304.66,
       "signal": "BUY"
     },
     "EMA100": {
-      "value": 1287.17,
+      "value": 1287.94,
       "signal": "BUY"
     },
     "EMA200": {
-      "value": 1257.14,
+      "value": 1258.06,
       "signal": "BUY"
     },
     "SMA20": {
-      "value": 1322.01,
-      "signal": "SELL"
+      "value": 1321.44,
+      "signal": "BUY"
     },
     "SMA50": {
-      "value": 1288.18,
+      "value": 1289.5,
       "signal": "BUY"
     },
     "SMA200": {
-      "value": 1263.33,
+      "value": 1263.68,
       "signal": "BUY"
     },
     "BollingerBands": {
-      "upper": 1356.11,
-      "middle": 1322.01,
-      "lower": 1287.91,
+      "upper": 1354.9,
+      "middle": 1321.44,
+      "lower": 1287.98,
       "signal": "NEUTRAL"
     },
     "KeltnerChannel": {
-      "upper": 1374.4,
-      "middle": 1318.15,
-      "lower": 1261.91
+      "upper": 1373.54,
+      "middle": 1318.84,
+      "lower": 1264.15
     },
     "DonchianChannel": {
       "upper": 1360.6,
       "lower": 1283.5
     },
     "ATR": {
-      "value": 25.94
+      "value": 25.99
     },
     "StandardDeviation": {
-      "value": 17.05
+      "value": 16.73
     },
     "OBV": {
-      "value": 41642226,
-      "signal": "SELL"
+      "value": 41908556,
+      "signal": "BUY"
     },
     "CMF": {
-      "value": 0.2735,
+      "value": 0.2755,
       "signal": "BUY"
     },
     "VWAP": {
-      "value": 1248.67,
+      "value": 1249.66,
       "signal": "BUY"
     },
     "EaseOfMovement": {
-      "value": -4860.382
+      "value": -4457.3889
     }
   }
 }

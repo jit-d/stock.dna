@@ -1,22 +1,14 @@
 {
   "symbol": "DIVISLAB",
-  "updated_at": "2026-12-18T16:30:57.115120",
-  "latest_price": 12734.0,
-  "final_signal": "NEUTRAL",
+  "updated_at": "2026-12-19T15:37:56.277628",
+  "latest_price": 12655.0,
+  "final_signal": "STRONG_BUY",
   "signal_summary": {
-    "buy_signals": 3,
-    "sell_signals": 3,
+    "buy_signals": 4,
+    "sell_signals": 1,
     "total_indicators": 10
   },
   "candles": [
-    {
-      "time": "2025-12-17",
-      "open": 6312.0,
-      "high": 6374.5,
-      "low": 6280.5,
-      "close": 6293.0,
-      "volume": 194825
-    },
     {
       "time": "2025-12-18",
       "open": 6300.0,
@@ -1983,50 +1975,58 @@
       "high": 12790.0,
       "low": 12519.0,
       "close": 12734.0,
-      "volume": 523076
+      "volume": 512906
+    },
+    {
+      "time": "2026-12-18",
+      "open": 12790.0,
+      "high": 12807.0,
+      "low": 12655.0,
+      "close": 12655.0,
+      "volume": 587881
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 74.69,
-      "signal": "SELL"
-    },
-    "StochasticRSI": {
-      "value": 48.44,
+      "value": 63.36,
       "signal": "NEUTRAL"
     },
+    "StochasticRSI": {
+      "value": 4.69,
+      "signal": "BUY"
+    },
     "MACD": {
-      "value": 561.4,
+      "value": 526.1,
       "signal": "SELL"
     },
-    "MACD_Histogram": -55.96,
+    "MACD_Histogram": -73.01,
     "CCI": {
-      "value": 53.04,
+      "value": 51.71,
       "signal": "NEUTRAL"
     },
     "Williams_R": {
-      "value": -19.66,
-      "signal": "SELL"
+      "value": -32.21,
+      "signal": "NEUTRAL"
     },
     "ROC": {
-      "value": 4.94,
+      "value": 1.65,
       "signal": "BUY"
     },
     "Momentum": {
-      "value": 53.0,
-      "signal": "BUY"
+      "value": -186.0,
+      "signal": "SELL"
     },
     "MFI": {
-      "value": 67.48,
+      "value": 66.14,
       "signal": "NEUTRAL"
     },
     "Ultimate_Oscillator": {
-      "value": 63.41,
+      "value": 59.8,
       "signal": "NEUTRAL"
     },
     "ADX": {
-      "value": 37.38,
-      "signal": "STRONG"
+      "value": 21.98,
+      "signal": "WEAK"
     },
     "SuperTrend": {
       "signal": "BUY"
@@ -2038,73 +2038,73 @@
       "signal": "SELL"
     },
     "Aroon": {
-      "up": 8.0,
-      "down": 92.0,
+      "up": 12.0,
+      "down": 96.0,
       "signal": "SELL"
     },
     "EMA20": {
-      "value": 12257.88,
+      "value": 12295.7,
       "signal": "BUY"
     },
     "EMA50": {
-      "value": 11210.34,
+      "value": 11267.0,
       "signal": "BUY"
     },
     "EMA100": {
-      "value": 10095.03,
+      "value": 10146.34,
       "signal": "BUY"
     },
     "EMA200": {
-      "value": 8868.25,
+      "value": 8913.29,
       "signal": "BUY"
     },
     "SMA20": {
-      "value": 12277.33,
+      "value": 12351.17,
       "signal": "BUY"
     },
     "SMA50": {
-      "value": 10857.75,
+      "value": 10919.85,
       "signal": "BUY"
     },
     "SMA200": {
-      "value": 8196.0,
+      "value": 8228.0,
       "signal": "BUY"
     },
     "BollingerBands": {
-      "upper": 13504.83,
-      "middle": 12277.33,
-      "lower": 11049.82,
+      "upper": 13478.9,
+      "middle": 12351.17,
+      "lower": 11223.45,
       "signal": "NEUTRAL"
     },
     "KeltnerChannel": {
-      "upper": 12868.68,
-      "middle": 12257.88,
-      "lower": 11647.08
+      "upper": 12900.4,
+      "middle": 12295.7,
+      "lower": 11691.0
     },
     "DonchianChannel": {
       "upper": 13039.0,
-      "lower": 10965.0
+      "lower": 11025.0
     },
     "ATR": {
-      "value": 330.25
+      "value": 293.21
     },
     "StandardDeviation": {
-      "value": 613.75
+      "value": 563.86
     },
     "OBV": {
-      "value": 19017025,
-      "signal": "BUY"
+      "value": 18224149,
+      "signal": "SELL"
     },
     "CMF": {
-      "value": 0.3356,
+      "value": 0.2364,
       "signal": "BUY"
     },
     "VWAP": {
-      "value": 8344.14,
+      "value": 8369.66,
       "signal": "BUY"
     },
     "EaseOfMovement": {
-      "value": 3250560.764
+      "value": 2434732.1313
     }
   }
 }
