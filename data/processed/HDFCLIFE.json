@@ -1,22 +1,14 @@
 {
   "symbol": "HDFCLIFE",
-  "updated_at": "2026-12-22T17:44:19.131903",
-  "latest_price": 596.7,
-  "final_signal": "STRONG_BUY",
+  "updated_at": "2026-12-23T17:38:35.098857",
+  "latest_price": 587.3,
+  "final_signal": "SELL",
   "signal_summary": {
-    "buy_signals": 4,
-    "sell_signals": 0,
+    "buy_signals": 2,
+    "sell_signals": 3,
     "total_indicators": 10
   },
   "candles": [
-    {
-      "time": "2025-12-22",
-      "open": 766.0,
-      "high": 769.0499877929688,
-      "low": 759.9500122070312,
-      "close": 761.7999877929688,
-      "volume": 767829
-    },
     {
       "time": "2025-12-23",
       "open": 759.9500122070312,
@@ -1968,127 +1960,151 @@
       "low": 592.4500122070312,
       "close": 596.7000122070312,
       "volume": 2301279
+    },
+    {
+      "time": "2026-12-21",
+      "open": 597.0,
+      "high": 600.5999755859375,
+      "low": 590.2999877929688,
+      "close": 590.2999877929688,
+      "volume": 1540546
+    },
+    {
+      "time": "2026-12-22",
+      "open": 591.9000244140625,
+      "high": 592.5,
+      "low": 580.5999755859375,
+      "close": 587.5,
+      "volume": 1113066
+    },
+    {
+      "time": "2026-12-23",
+      "open": 588.0,
+      "high": 590.9500122070312,
+      "low": 581.25,
+      "close": 587.2999877929688,
+      "volume": 854831
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 48.54,
+      "value": 57.87,
       "signal": "NEUTRAL"
     },
     "StochasticRSI": {
-      "value": 33.54,
-      "signal": "NEUTRAL"
+      "value": 81.07,
+      "signal": "SELL"
     },
     "MACD": {
-      "value": 9.54,
-      "signal": "BUY"
+      "value": 6.22,
+      "signal": "SELL"
     },
-    "MACD_Histogram": 0.32,
+    "MACD_Histogram": -1.99,
     "CCI": {
-      "value": 51.58,
+      "value": -38.62,
       "signal": "NEUTRAL"
     },
     "Williams_R": {
-      "value": -43.76,
+      "value": -64.33,
       "signal": "NEUTRAL"
     },
     "ROC": {
-      "value": 1.92,
+      "value": 0.2,
       "signal": "BUY"
     },
     "Momentum": {
-      "value": 20.8,
+      "value": 10.35,
       "signal": "BUY"
     },
     "MFI": {
-      "value": 43.93,
+      "value": 49.34,
       "signal": "NEUTRAL"
     },
     "Ultimate_Oscillator": {
-      "value": 56.43,
+      "value": 48.81,
       "signal": "NEUTRAL"
     },
     "ADX": {
-      "value": 1.96,
+      "value": 10.62,
       "signal": "WEAK"
     },
     "SuperTrend": {
       "signal": "BUY"
     },
     "Ichimoku": {
-      "signal": "BUY"
+      "signal": "SELL"
     },
     "Parabolic_SAR": {
-      "signal": "BUY"
+      "signal": "SELL"
     },
     "Aroon": {
-      "up": 16.0,
-      "down": 80.0,
+      "up": 28.0,
+      "down": 92.0,
       "signal": "SELL"
     },
     "EMA20": {
-      "value": 589.79,
-      "signal": "BUY"
+      "value": 589.4,
+      "signal": "SELL"
     },
     "EMA50": {
-      "value": 574.07,
+      "value": 575.68,
       "signal": "BUY"
     },
     "EMA100": {
-      "value": 569.88,
+      "value": 570.97,
       "signal": "BUY"
     },
     "EMA200": {
-      "value": 592.73,
-      "signal": "BUY"
+      "value": 592.78,
+      "signal": "SELL"
     },
     "SMA20": {
-      "value": 590.93,
-      "signal": "BUY"
+      "value": 590.94,
+      "signal": "SELL"
     },
     "SMA50": {
-      "value": 566.58,
+      "value": 568.94,
       "signal": "BUY"
     },
     "SMA200": {
-      "value": 577.61,
+      "value": 575.51,
       "signal": "BUY"
     },
     "BollingerBands": {
-      "upper": 613.39,
-      "middle": 590.93,
-      "lower": 568.47,
+      "upper": 611.82,
+      "middle": 590.94,
+      "lower": 570.06,
       "signal": "NEUTRAL"
     },
     "KeltnerChannel": {
-      "upper": 621.3,
-      "middle": 589.79,
-      "lower": 558.28
+      "upper": 616.46,
+      "middle": 589.4,
+      "lower": 562.33
     },
     "DonchianChannel": {
       "upper": 616.7,
-      "lower": 567.65
+      "lower": 571.0
     },
     "ATR": {
-      "value": 13.81
+      "value": 13.57
     },
     "StandardDeviation": {
-      "value": 11.23
+      "value": 10.44
     },
     "OBV": {
-      "value": -16253418,
+      "value": -20529690,
       "signal": "SELL"
     },
     "CMF": {
-      "value": -0.0759,
+      "value": -0.2249,
       "signal": "SELL"
     },
     "VWAP": {
-      "value": 601.17,
+      "value": 600.99,
       "signal": "SELL"
     },
     "EaseOfMovement": {
-      "value": 117.7508
+      "value": -140.9864
     }
   }
 }
