@@ -56,7 +56,7 @@ These signals are combined to calculate an overall Net Score.
               |
     +---------+---------+
     |         |         |
-   Buy       Sell    Neutral
+   Buy     Neutral     Sell
     |         |         |
     +---------+---------+
               |
