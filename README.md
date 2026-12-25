@@ -5,12 +5,6 @@ Analyse the signals. Understand the trend.
 
 stock.dna is a technical analysis dashboard designed to evaluate stocks using multiple technical indicators and combine their signals into an overall market view.
 
-<p align="center">
-<a href="https://jit-d.github.io/stock.dna/">
-<strong>↗ Launch stock.dna</strong>
-</a>
-</p>
-
 Overview
 
 stock.dna analyses stocks from the NIFTY 500 universe using multiple technical indicators across different categories.
