@@ -1,30 +1,14 @@
 {
   "symbol": "NIVABUPA",
-  "updated_at": "2026-12-23T17:38:46.987044",
-  "latest_price": 73.75,
-  "final_signal": "BUY",
+  "updated_at": "2026-12-25T17:26:03.171435",
+  "latest_price": 73.96,
+  "final_signal": "NEUTRAL",
   "signal_summary": {
     "buy_signals": 3,
-    "sell_signals": 2,
+    "sell_signals": 3,
     "total_indicators": 10
   },
   "candles": [
-    {
-      "time": "2025-12-23",
-      "open": 75.44999694824219,
-      "high": 76.3499984741211,
-      "low": 75.25,
-      "close": 76.02999877929688,
-      "volume": 569581
-    },
-    {
-      "time": "2025-12-24",
-      "open": 76.02999877929688,
-      "high": 76.38999938964844,
-      "low": 75.70999908447266,
-      "close": 75.94000244140625,
-      "volume": 454825
-    },
     {
       "time": "2025-12-26",
       "open": 75.18000030517578,
@@ -1983,12 +1967,20 @@
       "high": 74.41999816894531,
       "low": 72.87000274658203,
       "close": 73.75,
-      "volume": 824912
+      "volume": 824913
+    },
+    {
+      "time": "2026-12-24",
+      "open": 73.8499984741211,
+      "high": 74.29000091552734,
+      "low": 73.01000213623047,
+      "close": 73.95999908447266,
+      "volume": 463744
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 50.08,
+      "value": 54.64,
       "signal": "NEUTRAL"
     },
     "StochasticRSI": {
@@ -1996,37 +1988,37 @@
       "signal": "SELL"
     },
     "MACD": {
-      "value": -0.55,
+      "value": -0.43,
       "signal": "BUY"
     },
-    "MACD_Histogram": 0.18,
+    "MACD_Histogram": 0.25,
     "CCI": {
-      "value": 40.09,
+      "value": 50.39,
       "signal": "NEUTRAL"
     },
     "Williams_R": {
-      "value": -20.19,
-      "signal": "NEUTRAL"
+      "value": -15.14,
+      "signal": "SELL"
     },
     "ROC": {
-      "value": 2.69,
+      "value": 3.41,
       "signal": "BUY"
     },
     "Momentum": {
-      "value": 0.71,
+      "value": 1.89,
       "signal": "BUY"
     },
     "MFI": {
-      "value": 70.4,
+      "value": 73.16,
       "signal": "NEUTRAL"
     },
     "Ultimate_Oscillator": {
-      "value": 56.55,
+      "value": 56.48,
       "signal": "NEUTRAL"
     },
     "ADX": {
-      "value": 18.89,
-      "signal": "WEAK"
+      "value": 29.12,
+      "signal": "STRONG"
     },
     "SuperTrend": {
       "signal": "BUY"
@@ -2038,32 +2030,32 @@
       "signal": "BUY"
     },
     "Aroon": {
-      "up": 72.0,
-      "down": 12.0,
+      "up": 76.0,
+      "down": 16.0,
       "signal": "BUY"
     },
     "EMA20": {
-      "value": 73.17,
+      "value": 73.25,
       "signal": "BUY"
     },
     "EMA50": {
-      "value": 74.61,
+      "value": 74.58,
       "signal": "SELL"
     },
     "EMA100": {
-      "value": 76.57,
+      "value": 76.51,
       "signal": "SELL"
     },
     "EMA200": {
-      "value": 77.78,
+      "value": 77.68,
       "signal": "SELL"
     },
     "SMA20": {
-      "value": 73.09,
+      "value": 73.07,
       "signal": "BUY"
     },
     "SMA50": {
-      "value": 74.33,
+      "value": 74.2,
       "signal": "SELL"
     },
     "SMA200": {
@@ -2071,15 +2063,15 @@
       "signal": "SELL"
     },
     "BollingerBands": {
-      "upper": 75.51,
-      "middle": 73.09,
-      "lower": 70.66,
+      "upper": 75.47,
+      "middle": 73.07,
+      "lower": 70.67,
       "signal": "NEUTRAL"
     },
     "KeltnerChannel": {
-      "upper": 77.09,
-      "middle": 73.17,
-      "lower": 69.25
+      "upper": 77.17,
+      "middle": 73.25,
+      "lower": 69.33
     },
     "DonchianChannel": {
       "upper": 76.43,
@@ -2089,22 +2081,22 @@
       "value": 2.06
     },
     "StandardDeviation": {
-      "value": 1.21
+      "value": 1.2
     },
     "OBV": {
-      "value": 121980421,
-      "signal": "SELL"
+      "value": 122925028,
+      "signal": "BUY"
     },
     "CMF": {
-      "value": 0.2266,
+      "value": 0.2419,
       "signal": "BUY"
     },
     "VWAP": {
-      "value": 80.26,
+      "value": 80.27,
       "signal": "SELL"
     },
     "EaseOfMovement": {
-      "value": -52.778
+      "value": -20.2664
     }
   }
 }
