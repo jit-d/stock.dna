@@ -1,11 +1,11 @@
 {
   "symbol": "SYRMA",
-  "updated_at": "2026-12-28T21:12:59.229602",
-  "latest_price": 1683.0,
-  "final_signal": "STRONG_BUY",
+  "updated_at": "2026-12-29T18:20:41.260085",
+  "latest_price": 1622.0,
+  "final_signal": "BUY",
   "signal_summary": {
-    "buy_signals": 5,
-    "sell_signals": 0,
+    "buy_signals": 3,
+    "sell_signals": 2,
     "total_indicators": 10
   },
   "candles": [
@@ -1968,49 +1968,65 @@
       "low": 1664.0999755859375,
       "close": 1683.0,
       "volume": 581974
+    },
+    {
+      "time": "2026-12-28",
+      "open": 1655.0,
+      "high": 1669.699951171875,
+      "low": 1541.0,
+      "close": 1623.9000244140625,
+      "volume": 3448768
+    },
+    {
+      "time": "2026-12-29",
+      "open": 1615.800048828125,
+      "high": 1644.4000244140625,
+      "low": 1596.300048828125,
+      "close": 1622.0,
+      "volume": 825856
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 59.65,
+      "value": 44.22,
       "signal": "NEUTRAL"
     },
     "StochasticRSI": {
-      "value": 16.78,
+      "value": 0.0,
       "signal": "BUY"
     },
     "MACD": {
-      "value": 35.82,
-      "signal": "BUY"
+      "value": 25.5,
+      "signal": "SELL"
     },
-    "MACD_Histogram": 4.5,
+    "MACD_Histogram": -4.5,
     "CCI": {
-      "value": 85.0,
+      "value": -56.62,
       "signal": "NEUTRAL"
     },
     "Williams_R": {
-      "value": -37.25,
+      "value": -59.3,
       "signal": "NEUTRAL"
     },
     "ROC": {
-      "value": 0.96,
-      "signal": "BUY"
+      "value": -0.88,
+      "signal": "SELL"
     },
     "Momentum": {
-      "value": 46.6,
-      "signal": "BUY"
+      "value": -38.0,
+      "signal": "SELL"
     },
     "MFI": {
-      "value": 76.28,
+      "value": 58.25,
       "signal": "NEUTRAL"
     },
     "Ultimate_Oscillator": {
-      "value": 50.69,
+      "value": 48.05,
       "signal": "NEUTRAL"
     },
     "ADX": {
-      "value": 42.81,
-      "signal": "STRONG"
+      "value": 6.38,
+      "signal": "WEAK"
     },
     "SuperTrend": {
       "signal": "BUY"
@@ -2019,76 +2035,76 @@
       "signal": "BUY"
     },
     "Parabolic_SAR": {
-      "signal": "BUY"
+      "signal": "SELL"
     },
     "Aroon": {
-      "up": 44.0,
-      "down": 88.0,
+      "up": 52.0,
+      "down": 96.0,
       "signal": "NEUTRAL"
     },
     "EMA20": {
-      "value": 1636.45,
-      "signal": "BUY"
+      "value": 1633.99,
+      "signal": "SELL"
     },
     "EMA50": {
-      "value": 1594.71,
+      "value": 1596.88,
       "signal": "BUY"
     },
     "EMA100": {
-      "value": 1527.02,
+      "value": 1530.78,
       "signal": "BUY"
     },
     "EMA200": {
-      "value": 1365.45,
+      "value": 1370.55,
       "signal": "BUY"
     },
     "SMA20": {
-      "value": 1639.0,
-      "signal": "BUY"
+      "value": 1645.65,
+      "signal": "SELL"
     },
     "SMA50": {
-      "value": 1571.15,
+      "value": 1568.34,
       "signal": "BUY"
     },
     "SMA200": {
-      "value": 1329.24,
+      "value": 1337.94,
       "signal": "BUY"
     },
     "BollingerBands": {
-      "upper": 1733.48,
-      "middle": 1639.0,
-      "lower": 1544.51,
+      "upper": 1715.95,
+      "middle": 1645.65,
+      "lower": 1575.34,
       "signal": "NEUTRAL"
     },
     "KeltnerChannel": {
-      "upper": 1756.48,
-      "middle": 1636.45,
-      "lower": 1516.42
+      "upper": 1757.15,
+      "middle": 1633.99,
+      "lower": 1510.83
     },
     "DonchianChannel": {
       "upper": 1740.0,
-      "lower": 1490.1
+      "lower": 1541.0
     },
     "ATR": {
-      "value": 61.11
+      "value": 64.34
     },
     "StandardDeviation": {
-      "value": 47.24
+      "value": 35.15
     },
     "OBV": {
-      "value": 118002108,
+      "value": 113727484,
       "signal": "SELL"
     },
     "CMF": {
-      "value": 0.0583,
+      "value": 0.015,
       "signal": "BUY"
     },
     "VWAP": {
-      "value": 1265.11,
+      "value": 1269.1,
       "signal": "BUY"
     },
     "EaseOfMovement": {
-      "value": 15033.5912
+      "value": -23287.8983
     }
   }
 }

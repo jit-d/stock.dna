@@ -1,11 +1,11 @@
 {
   "symbol": "FACT",
-  "updated_at": "2026-12-28T21:12:16.698050",
-  "latest_price": 803.45,
-  "final_signal": "STRONG_BUY",
+  "updated_at": "2026-12-29T18:20:02.401440",
+  "latest_price": 780.45,
+  "final_signal": "BUY",
   "signal_summary": {
     "buy_signals": 4,
-    "sell_signals": 1,
+    "sell_signals": 3,
     "total_indicators": 10
   },
   "candles": [
@@ -1968,127 +1968,143 @@
       "low": 795.2999877929688,
       "close": 803.4500122070312,
       "volume": 68775
+    },
+    {
+      "time": "2026-12-28",
+      "open": 795.0,
+      "high": 798.0,
+      "low": 782.0,
+      "close": 785.4500122070312,
+      "volume": 52230
+    },
+    {
+      "time": "2026-12-29",
+      "open": 782.0,
+      "high": 797.7000122070312,
+      "low": 775.1500244140625,
+      "close": 780.4500122070312,
+      "volume": 51098
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 59.91,
+      "value": 46.87,
       "signal": "NEUTRAL"
     },
     "StochasticRSI": {
-      "value": 60.39,
-      "signal": "NEUTRAL"
-    },
-    "MACD": {
-      "value": 11.48,
+      "value": 0.0,
       "signal": "BUY"
     },
-    "MACD_Histogram": 0.72,
+    "MACD": {
+      "value": 7.52,
+      "signal": "SELL"
+    },
+    "MACD_Histogram": -2.4,
     "CCI": {
-      "value": 72.86,
+      "value": -59.81,
       "signal": "NEUTRAL"
     },
     "Williams_R": {
-      "value": -50.46,
-      "signal": "NEUTRAL"
+      "value": -88.48,
+      "signal": "BUY"
     },
     "ROC": {
-      "value": 1.73,
-      "signal": "BUY"
+      "value": -0.9,
+      "signal": "SELL"
     },
     "Momentum": {
-      "value": 15.95,
-      "signal": "BUY"
+      "value": -13.55,
+      "signal": "SELL"
     },
     "MFI": {
-      "value": 91.39,
+      "value": 88.85,
       "signal": "SELL"
     },
     "Ultimate_Oscillator": {
-      "value": 42.46,
+      "value": 40.86,
       "signal": "NEUTRAL"
     },
     "ADX": {
-      "value": 60.6,
+      "value": 37.08,
       "signal": "STRONG"
     },
     "SuperTrend": {
       "signal": "BUY"
     },
     "Ichimoku": {
-      "signal": "BUY"
+      "signal": "SELL"
     },
     "Parabolic_SAR": {
-      "signal": "BUY"
+      "signal": "SELL"
     },
     "Aroon": {
-      "up": 16.0,
-      "down": 88.0,
+      "up": 24.0,
+      "down": 96.0,
       "signal": "SELL"
     },
     "EMA20": {
-      "value": 792.12,
-      "signal": "BUY"
+      "value": 790.43,
+      "signal": "SELL"
     },
     "EMA50": {
-      "value": 778.69,
+      "value": 779.01,
       "signal": "BUY"
     },
     "EMA100": {
-      "value": 784.99,
-      "signal": "BUY"
+      "value": 784.91,
+      "signal": "SELL"
     },
     "EMA200": {
-      "value": 806.67,
+      "value": 806.2,
       "signal": "SELL"
     },
     "SMA20": {
-      "value": 792.46,
-      "signal": "BUY"
+      "value": 791.38,
+      "signal": "SELL"
     },
     "SMA50": {
-      "value": 759.94,
+      "value": 761.84,
       "signal": "BUY"
     },
     "SMA200": {
-      "value": 815.94,
+      "value": 817.03,
       "signal": "SELL"
     },
     "BollingerBands": {
-      "upper": 817.71,
-      "middle": 792.46,
-      "lower": 767.22,
+      "upper": 817.05,
+      "middle": 791.38,
+      "lower": 765.7,
       "signal": "NEUTRAL"
     },
     "KeltnerChannel": {
-      "upper": 838.79,
-      "middle": 792.12,
-      "lower": 745.46
+      "upper": 836.55,
+      "middle": 790.43,
+      "lower": 744.32
     },
     "DonchianChannel": {
       "upper": 836.5,
       "lower": 770.5
     },
     "ATR": {
-      "value": 25.01
+      "value": 24.14
     },
     "StandardDeviation": {
-      "value": 12.62
+      "value": 12.84
     },
     "OBV": {
-      "value": 110486561,
+      "value": 110383233,
       "signal": "SELL"
     },
     "CMF": {
-      "value": -0.0592,
+      "value": -0.1284,
       "signal": "SELL"
     },
     "VWAP": {
-      "value": 858.11,
+      "value": 858.07,
       "signal": "SELL"
     },
     "EaseOfMovement": {
-      "value": -37263.9283
+      "value": -102792.0482
     }
   }
 }
