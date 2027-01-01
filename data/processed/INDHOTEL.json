@@ -1,22 +1,14 @@
 {
   "symbol": "INDHOTEL",
-  "updated_at": "2026-12-31T18:16:45.253809",
-  "latest_price": 925.3,
-  "final_signal": "NEUTRAL",
+  "updated_at": "2027-01-01T18:35:47.865239",
+  "latest_price": 911.0,
+  "final_signal": "BUY",
   "signal_summary": {
     "buy_signals": 3,
-    "sell_signals": 3,
+    "sell_signals": 2,
     "total_indicators": 10
   },
   "candles": [
-    {
-      "time": "2025-12-31",
-      "open": 733.0,
-      "high": 740.9500122070312,
-      "low": 731.7000122070312,
-      "close": 738.8499755859375,
-      "volume": 2264023
-    },
     {
       "time": "2026-01-01",
       "open": 741.9500122070312,
@@ -1983,49 +1975,57 @@
       "high": 925.2999877929688,
       "low": 898.2999877929688,
       "close": 925.2999877929688,
-      "volume": 3893273
+      "volume": 3757695
+    },
+    {
+      "time": "2027-01-01",
+      "open": 923.9500122070312,
+      "high": 923.9500122070312,
+      "low": 906.7999877929688,
+      "close": 911.0,
+      "volume": 1122730
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 57.96,
+      "value": 46.51,
       "signal": "NEUTRAL"
     },
     "StochasticRSI": {
-      "value": 100.0,
-      "signal": "SELL"
+      "value": 42.86,
+      "signal": "NEUTRAL"
     },
     "MACD": {
-      "value": 8.16,
+      "value": 8.1,
       "signal": "SELL"
     },
-    "MACD_Histogram": -1.29,
+    "MACD_Histogram": -1.08,
     "CCI": {
-      "value": 93.02,
+      "value": 71.43,
       "signal": "NEUTRAL"
     },
     "Williams_R": {
-      "value": -5.09,
+      "value": -17.86,
       "signal": "SELL"
     },
     "ROC": {
-      "value": 0.72,
-      "signal": "BUY"
+      "value": -0.04,
+      "signal": "SELL"
     },
     "Momentum": {
-      "value": 18.3,
+      "value": 18.7,
       "signal": "BUY"
     },
     "MFI": {
-      "value": 58.96,
+      "value": 60.55,
       "signal": "NEUTRAL"
     },
     "Ultimate_Oscillator": {
-      "value": 69.72,
+      "value": 67.02,
       "signal": "NEUTRAL"
     },
     "ADX": {
-      "value": 45.0,
+      "value": 40.35,
       "signal": "STRONG"
     },
     "SuperTrend": {
@@ -2038,73 +2038,73 @@
       "signal": "BUY"
     },
     "Aroon": {
-      "up": 64.0,
-      "down": 20.0,
+      "up": 68.0,
+      "down": 24.0,
       "signal": "NEUTRAL"
     },
     "EMA20": {
-      "value": 900.63,
+      "value": 901.62,
       "signal": "BUY"
     },
     "EMA50": {
-      "value": 869.61,
+      "value": 871.24,
       "signal": "BUY"
     },
     "EMA100": {
-      "value": 822.82,
+      "value": 824.56,
       "signal": "BUY"
     },
     "EMA200": {
-      "value": 776.11,
+      "value": 777.43,
       "signal": "BUY"
     },
     "SMA20": {
-      "value": 904.59,
+      "value": 905.04,
       "signal": "BUY"
     },
     "SMA50": {
-      "value": 875.81,
+      "value": 878.83,
       "signal": "BUY"
     },
     "SMA200": {
-      "value": 736.67,
+      "value": 738.08,
       "signal": "BUY"
     },
     "BollingerBands": {
-      "upper": 927.95,
-      "middle": 904.59,
-      "lower": 881.22,
+      "upper": 928.53,
+      "middle": 905.04,
+      "lower": 881.55,
       "signal": "NEUTRAL"
     },
     "KeltnerChannel": {
-      "upper": 949.35,
-      "middle": 900.63,
-      "lower": 851.92
+      "upper": 949.39,
+      "middle": 901.62,
+      "lower": 853.85
     },
     "DonchianChannel": {
       "upper": 934.1,
       "lower": 819.0
     },
     "ATR": {
-      "value": 26.09
+      "value": 25.0
     },
     "StandardDeviation": {
-      "value": 11.68
+      "value": 11.75
     },
     "OBV": {
-      "value": 97481434,
-      "signal": "BUY"
-    },
-    "CMF": {
-      "value": -0.0088,
+      "value": 96175495,
       "signal": "SELL"
     },
+    "CMF": {
+      "value": 0.0019,
+      "signal": "BUY"
+    },
     "VWAP": {
-      "value": 739.38,
+      "value": 739.61,
       "signal": "BUY"
     },
     "EaseOfMovement": {
-      "value": -6388.6342
+      "value": -5233.5273
     }
   }
 }

@@ -1,22 +1,14 @@
 {
   "symbol": "RECLTD",
-  "updated_at": "2026-12-31T18:17:11.083856",
-  "latest_price": 277.5,
-  "final_signal": "NEUTRAL",
+  "updated_at": "2027-01-01T18:36:03.897378",
+  "latest_price": 279.3,
+  "final_signal": "STRONG_SELL",
   "signal_summary": {
-    "buy_signals": 3,
-    "sell_signals": 3,
+    "buy_signals": 1,
+    "sell_signals": 4,
     "total_indicators": 10
   },
   "candles": [
-    {
-      "time": "2025-12-31",
-      "open": 351.6000061035156,
-      "high": 362.0,
-      "low": 351.54998779296875,
-      "close": 356.79998779296875,
-      "volume": 5847158
-    },
     {
       "time": "2026-01-01",
       "open": 360.0,
@@ -1983,50 +1975,58 @@
       "high": 277.5,
       "low": 272.54998779296875,
       "close": 277.5,
-      "volume": 1501718
+      "volume": 1423137
+    },
+    {
+      "time": "2027-01-01",
+      "open": 275.1000061035156,
+      "high": 279.29998779296875,
+      "low": 274.29998779296875,
+      "close": 279.29998779296875,
+      "volume": 721423
     }
   ],
   "indicators": {
     "RSI": {
-      "value": 33.25,
+      "value": 38.53,
       "signal": "NEUTRAL"
     },
     "StochasticRSI": {
-      "value": 61.0,
-      "signal": "NEUTRAL"
-    },
-    "MACD": {
-      "value": -4.89,
+      "value": 85.59,
       "signal": "SELL"
     },
-    "MACD_Histogram": -0.49,
+    "MACD": {
+      "value": -4.67,
+      "signal": "SELL"
+    },
+    "MACD_Histogram": -0.23,
     "CCI": {
-      "value": -110.93,
-      "signal": "BUY"
+      "value": -84.5,
+      "signal": "NEUTRAL"
     },
     "Williams_R": {
-      "value": -66.85,
+      "value": -57.14,
       "signal": "NEUTRAL"
     },
     "ROC": {
-      "value": -2.96,
+      "value": -1.91,
       "signal": "SELL"
     },
     "Momentum": {
-      "value": -4.5,
+      "value": -1.6,
       "signal": "SELL"
     },
     "MFI": {
-      "value": 19.01,
-      "signal": "BUY"
+      "value": 22.2,
+      "signal": "NEUTRAL"
     },
     "Ultimate_Oscillator": {
-      "value": 46.91,
+      "value": 49.13,
       "signal": "NEUTRAL"
     },
     "ADX": {
-      "value": 32.92,
-      "signal": "STRONG"
+      "value": 20.88,
+      "signal": "WEAK"
     },
     "SuperTrend": {
       "signal": "BUY"
@@ -2038,73 +2038,73 @@
       "signal": "SELL"
     },
     "Aroon": {
-      "up": 92.0,
-      "down": 8.0,
+      "up": 96.0,
+      "down": 12.0,
       "signal": "BUY"
     },
     "EMA20": {
-      "value": 284.22,
+      "value": 283.76,
       "signal": "SELL"
     },
     "EMA50": {
-      "value": 292.48,
+      "value": 291.96,
       "signal": "SELL"
     },
     "EMA100": {
-      "value": 304.67,
+      "value": 304.24,
       "signal": "SELL"
     },
     "EMA200": {
-      "value": 320.52,
+      "value": 321.03,
       "signal": "SELL"
     },
     "SMA20": {
-      "value": 285.24,
+      "value": 284.42,
       "signal": "SELL"
     },
     "SMA50": {
-      "value": 292.04,
+      "value": 291.58,
       "signal": "SELL"
     },
     "SMA200": {
-      "value": 327.9,
+      "value": 327.62,
       "signal": "SELL"
     },
     "BollingerBands": {
-      "upper": 298.36,
-      "middle": 285.24,
-      "lower": 272.12,
+      "upper": 296.84,
+      "middle": 284.42,
+      "lower": 271.99,
       "signal": "NEUTRAL"
     },
     "KeltnerChannel": {
-      "upper": 296.6,
-      "middle": 284.22,
-      "lower": 271.84
+      "upper": 296.19,
+      "middle": 283.76,
+      "lower": 271.33
     },
     "DonchianChannel": {
       "upper": 303.9,
       "lower": 271.35
     },
     "ATR": {
-      "value": 6.23
+      "value": 6.22
     },
     "StandardDeviation": {
-      "value": 6.56
+      "value": 6.21
     },
     "OBV": {
-      "value": -3005021,
+      "value": -8209337,
       "signal": "BUY"
     },
     "CMF": {
-      "value": -0.1297,
+      "value": -0.1196,
       "signal": "SELL"
     },
     "VWAP": {
-      "value": 340.58,
+      "value": 340.5,
       "signal": "SELL"
     },
     "EaseOfMovement": {
-      "value": -248.8234
+      "value": -102.4014
     }
   }
 }
